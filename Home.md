@@ -1,0 +1,5 @@
+# Welcome to my blog!
+I will post here all the entrance to the different project I will be doing during this course
+
+First one is vacuum cleaner
+
