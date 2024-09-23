@@ -14,3 +14,10 @@ When the vacuum doesn't encounter any obstacles, I programmed it to move in a sp
 However, with the previous setup, the robot often got stuck in corners. To address this, I implemented an emergency mode, which relies on two variables: the number of times the robot hits a wall with the bumper, and whether it is currently in an emergency state. I decided that 20 hits would trigger the emergency state, as 10 was too easy to reach with frequent collisions. Through experimentation, 20 hits seemed like a good threshold.
 
 In emergency mode, the robot measures the distance at 45-degree angles from the front-right and front-left of the robot, calculates the average of those distances, and if the average is less than 3 meters, the robot turns to the left and remains in the emergency state. Otherwise, the emergency state is deactivated, and the robot can continue vacuuming normally.
+
+I realized that in the spiral pattern if I change the radius to 0.5 and I decrease the radium instead of increasing it it goes much better I also created an if for the radius less than 0.1 restore in 1.
+I also increase the lineal velocity to 3.
+
+The following image is how the vacuum works in 5 minutes.
+
+![imagen](https://github.com/user-attachments/assets/1b7bdf44-0e25-4369-a7cd-f567a954b752)
