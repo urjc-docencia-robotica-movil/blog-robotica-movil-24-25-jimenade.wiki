@@ -21,3 +21,9 @@ I also increase the lineal velocity to 3.
 The following image is how the vacuum works in 5 minutes.
 
 ![imagen](https://github.com/user-attachments/assets/1b7bdf44-0e25-4369-a7cd-f567a954b752)
+
+After some tests, I decided to reduce the linear velocity to 1.5.
+And this is the result after cleaning for 5 minutes:
+
+![image](https://github.com/user-attachments/assets/87cef94a-e7af-4e57-ad55-ade95acc53f2)
+
