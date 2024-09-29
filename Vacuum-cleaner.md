@@ -27,3 +27,6 @@ And this is the result after cleaning for 5 minutes:
 
 ![image](https://github.com/user-attachments/assets/87cef94a-e7af-4e57-ad55-ade95acc53f2)
 
+Here is the video showing how it works:
+![](https://github.com/urjc-docencia-robotica-movil/blog-robotica-movil-24-25-jimenade/blob/main/VID_20240929_122220.mp4)
+
