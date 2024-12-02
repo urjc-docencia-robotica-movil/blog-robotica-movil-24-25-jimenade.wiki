@@ -7,4 +7,6 @@ The second is a F1 car.
 
 The third one is an avoid obstacle using VFF.
 
-The number 4 is global navigation.
+The 4th is global navigation.
+
+The last one is Montecarlo Localization by laser
